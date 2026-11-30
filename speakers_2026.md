@@ -1,5 +1,5 @@
 ---
-title: Soapbox Science Tübingen
+title: Soapbox Science Tübingen 2026
 ---
 
 # Speakers

@@ -51,17 +51,21 @@ you have been burning to ask. Or simply hear them talk about what
 fascinates them, and why they think they have the most fantastic job in the
 world!
 
-11 July 2026
+19 June 2027
 {: style="color:#159957; font-size: 200%; font-weight: bold; text-align: center;"}
 Tübingen Holzmarkt
 {: style="color:#159957; font-size: 150%; font-weight: bold; text-align: center;"}
 
-![](./assets/logos/soapbox_science_poster.png)
+![](./assets/logos/call_for_speakers_2027.png)
 
 Curious about our event? [Sign up to volunteer](https://forms.gle/wCfucpFjNLd5hV1a7) — we'd love to have you!
 {: style="font-size: 90%; color: #666; text-align: center; background-color: rgba(21, 153, 87, 0.05); padding: 6px 18px; border-radius: 6px; display: table; margin: 0 auto;"}
 
 ## Speakers
+
+![](./assets/logos/coming_soon.jpeg)
+
+{% comment %}
 
 <div class="grid_container">
   {% for speaker in site.speakers26 %}
@@ -73,6 +77,7 @@ Curious about our event? [Sign up to volunteer](https://forms.gle/wCfucpFjNLd5hV
     </div>
   {% endfor %}
 </div>
+{% endcomment %}
 
 ## Organising team
 
@@ -87,6 +92,7 @@ Curious about our event? [Sign up to volunteer](https://forms.gle/wCfucpFjNLd5hV
 
 ## Previous years
 
+### [July 2026]({{ site.baseurl }}{% link speakers_2026.md %})
 ### [July 2025]({{ site.baseurl }}{% link speakers_2025.md %})
 
 
