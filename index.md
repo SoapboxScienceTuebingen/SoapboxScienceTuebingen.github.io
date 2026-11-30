@@ -34,27 +34,116 @@ title: Soapbox Science Tübingen
     transform: scale(1.1);
     filter: grayscale(100%);
   }
+
+  .mission-disclosure {
+    width: 100%;
+    margin: 0 0 1.75rem;
+    border: 1px solid #dce6f0;
+    border-radius: 0.4rem;
+    background: #fff;
+  }
+
+  .mission-disclosure[open] {
+    border: none;
+  }
+
+  .mission-disclosure summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 52px;
+    padding: 0.75rem 1rem;
+    color: #159957;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .mission-disclosure summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mission-disclosure summary::after {
+    content: ">";
+    display: inline-grid;
+    flex: 0 0 1.8rem;
+    width: 1.8rem;
+    height: 1.8rem;
+    margin-left: 1rem;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(21, 153, 87, 0.09);
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1;
+  }
+
+  .mission-disclosure[open] summary::after {
+    content: "^";
+  }
+
+  .mission-disclosure summary:hover {
+    background: rgba(21, 153, 87, 0.035);
+  }
+
+  .mission-disclosure summary:focus-visible {
+    outline: 3px solid rgba(21, 153, 87, 0.32);
+    outline-offset: 3px;
+  }
+
+  .mission-disclosure-content {
+    max-width: 58rem;
+    padding: 0.25rem 1.25rem 1.25rem;
+    color: #606c71;
+    text-align: justify;
+  }
+
+  .mission-disclosure-content p {
+    margin: 0;
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  @media screen and (max-width: 42em) {
+    .mission-disclosure {
+      margin-bottom: 1.25rem;
+    }
+
+    .mission-disclosure summary {
+      min-height: 48px;
+      padding: 0.65rem 0.85rem;
+      font-size: 1.05rem;
+    }
+
+    .mission-disclosure-content {
+      padding: 0.15rem 0.85rem 1rem;
+    }
+  }
 </style>
 
-## Our mission
+<details class="mission-disclosure">
+  <summary>What is Soapbox Science?</summary>
+  <div class="mission-disclosure-content">
+    <p>
+      Soapbox Science is a novel public outreach platform for promoting women and
+      non-binary scientists and the science they do. Events transform public areas
+      into an arena for public learning and scientific debate; they follow the format
+      of London Hyde Park’s Speaker’s Corner, which is historically an arena for
+      public debate. With Soapbox Science, we want to make sure that everyone has the
+      opportunity to enjoy, learn from, heckle, question, probe, interact with and be
+      inspired by some of our leading scientists. No middle man, no PowerPoint slide,
+      no amphitheatre – just remarkable women and non-binary scientists who are there
+      to amaze you with their latest discoveries, and to answer the science questions
+      you have been burning to ask. Or simply hear them talk about what
+      fascinates them, and why they think they have the most fantastic job in the
+      world!
+    </p>
+  </div>
+</details>
 
-Soapbox Science is a novel public outreach platform for promoting women and
-non-binary scientists and the science they do. Events transform public areas
-into an arena for public learning and scientific debate; they follow the format
-of London Hyde Park’s Speaker’s Corner, which is historically an arena for
-public debate. With Soapbox Science, we want to make sure that everyone has the
-opportunity to enjoy, learn from, heckle, question, probe, interact with and be
-inspired by some of our leading scientists. No middle man, no PowerPoint slide,
-no amphitheatre – just remarkable women and non-binary scientists who are there
-to amaze you with their latest discoveries, and to answer the science questions
-you have been burning to ask. Or simply hear them talk about what
-fascinates them, and why they think they have the most fantastic job in the
-world!
-
-19 June 2027
+19 June 2027, Tübingen Holzmarkt
 {: style="color:#159957; font-size: 200%; font-weight: bold; text-align: center;"}
-Tübingen Holzmarkt
-{: style="color:#159957; font-size: 150%; font-weight: bold; text-align: center;"}
 
 ![](./assets/logos/call_for_speakers_2027.png)
 
